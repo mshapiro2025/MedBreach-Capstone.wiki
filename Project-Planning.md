@@ -2,9 +2,10 @@
 ## Problem
 - Medical devices are black boxes to end users when it comes to cybersecurity
 People are trusting these devices to keep them alive with no information about their security
-## Source: MiniMed hacks
-- https://nvd.nist.gov/vuln/detail/CVE-2019-10964
-- https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity#safety
+* Source: MiniMed hacks
+> >https://nvd.nist.gov/vuln/detail/CVE-2019-10964
+
+> > https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity#safety
 - People deserve transparency and peace of mind regarding their medical devices’ security
 ## Project
 - Analyze existing medical devices for vulnerabilities and document
