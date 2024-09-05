@@ -27,6 +27,11 @@ People deserve transparency and peace of mind regarding their medical devices’
 - https://www.mobihealthnews.com/news/fda-warns-bluetooth-low-energy-vulnerability-affecting-connected-medical-devices 
 - Bluetooth-Related Flaws Threaten Dozens of Medical Devices - Wired
 - https://www.wired.com/story/bluetooth-flaws-ble-internet-of-things-pacemakers/ 
+-FBI vulnerability report on medical devices
+https://www.ic3.gov/Media/News/2022/220912.pdf
+- Government Office of Accountability report on vulnerabilities in medical devices
+https://www.gao.gov/assets/d24106683.pdf
+
 
 # Capstone End Goals
 - Minimed 530G
