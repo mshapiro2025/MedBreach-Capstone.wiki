@@ -5,11 +5,12 @@ Medical devices are black boxes to end users when it comes to cybersecurity. Peo
 Source: MiniMed hacks
 >https://nvd.nist.gov/vuln/detail/CVE-2019-10964
 
-- There are various vulnerabilities in currently used medical devices which have been found
- https://www.gao.gov/assets/d24106683.pdf
+There are various vulnerabilities in currently used medical devices which have been found
+>https://www.gao.gov/assets/d24106683.pdf
 
-> > https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity#safety
-- People deserve transparency and peace of mind regarding their medical devices’ security
+>https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity#safety
+People deserve transparency and peace of mind regarding their medical devices’ security
+
 ## Project
 - Analyze existing medical devices for vulnerabilities and document
 - Exploit vulnerabilities and document
