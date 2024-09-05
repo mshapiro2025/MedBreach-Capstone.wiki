@@ -1,7 +1,6 @@
 # Capstone Concept
 ## Problem
-- Medical devices are black boxes to end users when it comes to cybersecurity
-People are trusting these devices to keep them alive with no information about their security
+- Medical devices are black boxes to end users when it comes to cybersecurity. People are trusting these devices to keep them alive with no information about their security, which can be a major concern.
 * Source: MiniMed hacks
 > >https://nvd.nist.gov/vuln/detail/CVE-2019-10964
 
