@@ -5,7 +5,7 @@
 > >https://nvd.nist.gov/vuln/detail/CVE-2019-10964
 
 - There are various vulnerabilities in currently used medical devices which have been found
-https://www.gao.gov/assets/d24106683.pdf
+ https://www.gao.gov/assets/d24106683.pdf
 
 > > https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity#safety
 - People deserve transparency and peace of mind regarding their medical devices’ security
