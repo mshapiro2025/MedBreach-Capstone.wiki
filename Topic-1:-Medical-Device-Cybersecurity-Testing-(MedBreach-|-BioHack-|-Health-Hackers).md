@@ -49,8 +49,11 @@ We will be testing the hardware and software security of various medical devices
 ## Scope
 ### MiniMed 530G (Focusing on hardware hacking)
 >Hardware Dissection: Dismantling device to remove PCBs [DONE]
+
 >Chip analysis: Identify all possible microchips on PCBs and research for potential vulnerabilities [DONE]
+
 >Perform chip-off analysis of static RAM chip (remove chip, solder chip, pull data from chip using Arduino programming, analyze data) [IN PROGRESS]
+
 >Perform analysis of CPU (connect chip to power, test for vulnerable UART output) [IN PROGRESS]
 
 ### OmniPod
