@@ -38,8 +38,11 @@ We will be testing the hardware and software security of various medical devices
 # Capstone Project
 - Analyze existing medical devices for vulnerabilities and document
 >Ainsley Smith: OmniPod
+
 >Molly Shapiro: MiniMed 530G
+
 >Michael Coyne: Philips Intellivue
+
 - Exploit vulnerabilities and document
 - Propose remediation for vulnerabilities
 
