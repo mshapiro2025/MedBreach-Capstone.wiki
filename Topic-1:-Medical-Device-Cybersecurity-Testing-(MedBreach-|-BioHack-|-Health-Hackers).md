@@ -56,6 +56,16 @@ We will be testing the hardware and software security of various medical devices
 
 >Perform analysis of CPU (connect chip to power, test for vulnerable UART output) [IN PROGRESS]
 
-### OmniPod
+### OmniPod Dash (Focusing on Hardware Hacking or Exploiting a Backdoor)
+
+>Hardware Dissection: Dismantling device to remove PCBs [Done]
+
+>Perform chip-off analysis of any relevant chips and accessing any and all data available [IN PROGRESS]
+
+>Perform analysis of CPU [IN PROGRESS]
+
+>Attempt to access data by exploiting update vulnerabilities [IN PROGRESS]
+
+
 
 ### Philips Intellivue
