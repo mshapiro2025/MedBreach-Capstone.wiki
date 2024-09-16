@@ -68,7 +68,7 @@ We will be testing the hardware and software security of various medical devices
 
 
 
-### Philips Intellivue
+### Philips Intellivue MP5
 >Dismantle device to find PCBs [In Progress]
 
 >Analysis of CPU [In Progress]
