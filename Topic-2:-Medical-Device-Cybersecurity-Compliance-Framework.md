@@ -37,6 +37,12 @@ We will be testing the hardware and software security of various medical devices
 
 # Capstone Project
 - Analyze existing medical devices for vulnerabilities and document
+- Perform exploitation of medical devices and document
+- Categorize all vulnerabilities found and exploited
+- Propose standards that would remediate the vulnerabilities found and exploited
+- Perform additional research to find vulnerabilities for other categories of medical devices
+- Propose additional standards that would remediate other vulnerabilities
+- Organize standards into a compliance framework
 
 ## Scope
 ### MiniMed 530G (Focusing on hardware hacking)
@@ -51,3 +57,16 @@ We will be testing the hardware and software security of various medical devices
 ### OmniPod
 
 ### Philips Intellivue
+
+### Compliance Framework
+>Document all findings from research [IN PROGRESS]
+
+>Document all findings from exploitation [IN PROGRESS]
+
+>Propose standards for findings from research [IN PROGRESS]
+
+>Propose standards for findings from exploitation [IN PROGRESS]
+
+>Perform additional research to identify gaps in framework [NOT STARTED]
+
+>Organize standards into categories in a framework [NOT STARTED]
