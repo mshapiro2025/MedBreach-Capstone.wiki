@@ -65,7 +65,14 @@ We will be testing the hardware and software security of various medical devices
 >Attempt to access data by exploiting update vulnerabilities [IN PROGRESS]
 
 
-### Philips Intellivue
+### Philips Intellivue MP5
+>Dismantle device to find PCBs [In Progress]
+
+>Analysis of CPU [In Progress]
+
+>Analysis of software and firmware for vulnerabilities [In Progress]
+
+>Attempt further exploitation on any found vulnerabilities [In Progress]
 
 ### Compliance Framework
 >Document all findings from research [IN PROGRESS]
