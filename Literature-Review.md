@@ -1,2 +1,4 @@
 # Literature Review
 ## Medtronic Minimed 530G
+[What's inside an insulin pump - MiniMed530 (Antonis Karafotakis, Youtube)](https://www.youtube.com/watch?v=TqwQqCbmgoE)
+> This video is a dissection of the MiniMed 530G insulin pump, which is one of the devices this project will analyze. It demonstrates how to remove the reservoir of the pump (where the insulin cartridge is stored), the battery, and eventually the end cap that contains the PCBs inside the device. Device parts are described as they are removed, and they are labeled at the end of the video. This video is extremely useful for gaining a sense of how the device is built on a more granular level. However, it does not analyze each specific microchip on the board, which is crucial information for understanding all potential avenues of hardware hacking for the MiniMed 530G. 
