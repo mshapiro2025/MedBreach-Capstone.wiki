@@ -15,6 +15,9 @@ https://doi.org/10.54489/ijcim.v2i2.106
 
 https://doi.org/10.54489/ijcim.v2i2.107
 
+[Hacking Medical Devices for Fun and Insulin: Breaking the Human SCADA System (Jerome Radcliffe)](https://cs.uno.edu/~dbilar/BH-US-2011/materials/Radcliffe/BH_US_11_Radcliffe_Hacking_Medical_Devices_WP.pdf)
+> This paper details an experiment in capturing and manipulating the transmissions of an insulin pump and continuous glucose monitor. It documents the steps taken to determine relevant information about how the device transmits data and potential ways to capture that data,  
+
 ### Citations
 1. Karafotakis, Antonis. “What’s inside an Insulin Pump - MiniMed530.” YouTube, YouTube, 19 Mar. 2019, www.youtube.com/watch?v=TqwQqCbmgoE. 
 2. STAKEHOLDERS’ PERSPECTIVES ON WEARABLE INTERNET OF MEDICAL THINGS PRIVACY AND SECURITY. (2022). International Journal of Computations, Information and Manufacturing (IJCIM), 2(2). https://doi.org/10.54489/ijcim.v2i2.109
