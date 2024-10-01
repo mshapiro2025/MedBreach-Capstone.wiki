@@ -31,5 +31,23 @@ Claroty’s Team82 did a talk/presentation on attacking a patient monitor throug
 [2] Preminger, A., & Brizinov, S. (2023, January 10). Team82 Patient Monitoring System Hacking. YouTube. https://www.youtube.com/watch?v=lHZtDS7jPbo
 
 
+## Insulet OmniPod Dash
+
+
+In 2011 Insulet created the first tubeless insulin pump that used low-level frequency Bluetooth rather than a tube to deliver insulin. The device allows you to plug in the carbs you are taking, your blood sugar, and how much insulin you want to take, the device then sends how much insulin to inject to your pump and it delivers you insulin. Since 2011, as the generations of OmniPod have continued, new features, and functions have been implemented. With these new releases of devices, other issues have arisen, and with dissatisfaction from some customers, some users decided even to hack their own devices making a move toward bionic pancreases themselves. This movement, called “We Are Not Waiting”[1] used open-source coding and information to allow individuals to customize their devices, and allow them to give insulin based on their projected blood sugar levels, similar to the Omnipod 6. This movement forced Insulet to add the feature to their next system, but because the items were so easy to change and adjust, it allowed a user to create an app on their phone in replacement of the dash itself [2]. 
+
+A University of Cambridge student did a complete teardown of a previous OmniPod device, tearing down the PDM and the pump, exposing the engineering of the device and a complete analysis of all components, a firmware extraction, and security of the PDM itself [3]. This teardown and testing showcased and spoke on different aspects of not only the devices, but the security of medical devices as a whole, and how the security of these devices may have a direct impact on the user’s health, as the possibility of a bad actor weaponizing or hijacking someone's medical devices is a very real threat. 
+
+The mass amount of diabetics who use CGMs (continuous glucose monitoring devices), and devices such as the OmniPod Dash have risen over the years, because of their ease of use and accessibility. With these devices also come passive and active attacks, such as eavesdropping on wireless communication gaining control of devices, and using them to harm the person it is attached to [4]. These attacks showcased are anything from privacy attacks, integrity attacks, and availability attacks, all of which can be showcased and used for the purposes of this project. 
+
+### Refrences
+
+[1] Jansky, Bianca, and Henriette Langstrup. “Device activism and material participation in healthcare: Retracing forms of engagement in the #wearenotwaiting movement for open-source closed-loop systems in type 1 diabetes self-care.” BioSocieties, vol. 18, no. 3, 22 Apr. 2022, pp. 498–522, https://doi.org/10.1057/s41292-022-00278-4. 
+[2] CNET. “I Used Loop to Hack My Insulin Pump.” YouTube, YouTube, 12 Apr. 2022, www.youtube.com/watch?v=vjQuy4VFbQ8&t=614s. 
+[3] Skorobogatov, Sergei. Deep Dip Teardown of Tubeless Insulin Pump. 2017, doi:10.17863/CAM.23096.
+[4] C. Li, A. Raghunathan, N. K. Jha: Hijacking an insulin pump: Security attacks and defenses for a diabetes therapy system. In Proceedings of the 13th IEEE International Conference on e-Health Networking, Applications, and Services, June 2011, pp 150-156 
+
+
+
 
 
