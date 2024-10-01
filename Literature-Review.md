@@ -40,7 +40,7 @@ A University of Cambridge student did a complete teardown of a previous OmniPod 
 
 The mass amount of diabetics who use CGMs (continuous glucose monitoring devices), and devices such as the OmniPod Dash have risen over the years, because of their ease of use and accessibility. With these devices also come passive and active attacks, such as eavesdropping on wireless communication gaining control of devices, and using them to harm the person it is attached to [4]. These attacks showcased are anything from privacy attacks, integrity attacks, and availability attacks, all of which can be showcased and used for the purposes of this project. 
 
-### Refrences
+### Citations
 
 [1] Jansky, Bianca, and Henriette Langstrup. “Device activism and material participation in healthcare: Retracing forms of engagement in the #wearenotwaiting movement for open-source closed-loop systems in type 1 diabetes self-care.” BioSocieties, vol. 18, no. 3, 22 Apr. 2022, pp. 498–522, https://doi.org/10.1057/s41292-022-00278-4. 
 
