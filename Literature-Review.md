@@ -43,8 +43,11 @@ The mass amount of diabetics who use CGMs (continuous glucose monitoring devices
 ### Refrences
 
 [1] Jansky, Bianca, and Henriette Langstrup. “Device activism and material participation in healthcare: Retracing forms of engagement in the #wearenotwaiting movement for open-source closed-loop systems in type 1 diabetes self-care.” BioSocieties, vol. 18, no. 3, 22 Apr. 2022, pp. 498–522, https://doi.org/10.1057/s41292-022-00278-4. 
+
 [2] CNET. “I Used Loop to Hack My Insulin Pump.” YouTube, YouTube, 12 Apr. 2022, www.youtube.com/watch?v=vjQuy4VFbQ8&t=614s. 
+
 [3] Skorobogatov, Sergei. Deep Dip Teardown of Tubeless Insulin Pump. 2017, doi:10.17863/CAM.23096.
+
 [4] C. Li, A. Raghunathan, N. K. Jha: Hijacking an insulin pump: Security attacks and defenses for a diabetes therapy system. In Proceedings of the 13th IEEE International Conference on e-Health Networking, Applications, and Services, June 2011, pp 150-156 
 
 
