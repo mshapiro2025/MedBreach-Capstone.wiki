@@ -45,4 +45,34 @@ In the screen command, "ttyUSB0" is the name of the USB as found using the first
 
 The next step was to perform a logic capture to visualize the data flow with a Saleae Logic Analyzer. The ground cable connecting the VR table to the Attify Badge was removed, as were the Tx and Rx cables. One ground cable on the Saleae was connected to the VR table where the chip's ground pin was, and another was connected to the Attify Badge's ground pin. Two non-ground cables on the Saleae were connected to the VR table where the Tx and Rx pins were. The voltage cable was left on the Attify Badge, and the Badge was unplugged from the Kali laptop.&#x20;
 
-We downloaded Saleae's Logic 2 application onto a separate Windows laptop and opened it, then selected the Saleae device and started a logic capture before plugging the Badge back into the Kali laptop to power it again. Once it was powered, the logic analyzer showed data and voltage movement.&#x20;
+We downloaded Saleae's Logic 2 application onto a separate Windows laptop and opened it, then selected the Saleae device and started a logic capture before plugging the Badge back into the Kali laptop to power it again. Once it was powered, the logic analyzer showed data and voltage movement. It was determined based on the logic analyzer that utilizing this chip may not yield a shell, so the testing switched to the static RAM chip.&#x20;
+
+# Moving Forward
+
+Practice soldering- will need to solder to the pins on the bottom of the static RAM
+
+Take static ram chip off with chip-off
+> Set PCB with RAM on hot plate- preheat with heating function on hot plate to 200-300 degrees Celsius. 
+> Apply flux to the PCB while preheating.
+> Begin to apply heat with the hot air gun at 300-500 degrees Celsius around the edges of the chip. 
+> Continue to apply flux as heat is applied. 
+> Test for movement with a pair of tweezers. If the chip is moving, remove immediately. 
+> If necessary, leave the hot air gun suspended over the chip for a few minutes, then check again. 
+> Once the chip is removed, this step is complete. 
+
+Analyze static RAM sheet to determine what needs to happen to pull data
+> Search data sheet for information regarding which pins take part in data transfer.
+> Search data sheet for information regarding how those pins must be utilized.
+> Search data sheet for information regarding how the pins must be manipulated to output data.
+
+Connect static RAM chip to Arduino and write script to pull data
+> Write Arduino script based off of information pulled from data sheet. 
+> Solder wires to pins on static RAM chip based on information found on data sheet.
+> Connect soldered wires to Arduino.
+> Run Arduino script to obtain all information from static RAM chip.
+
+Pull firmware and analyze with binwalk or dd
+> Take data obtained from static RAM chip and analyze.
+> Test binwalk and dd commands to see if the data obtained is a firmware image.
+> If so, use binwalk and dd to extract firmware. 
+> Search for useful information like data from pump usage, password hashes, etc.
