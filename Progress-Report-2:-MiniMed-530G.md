@@ -1,6 +1,6 @@
 # Arduino Programming for Chip Manipulation
 
-Working with the Winbond 3V serial flash memory chip](https://www.mouser.com/datasheet/2/949/w25q128jv_revf_03272018_plus-1489608.pdf?srsltid=AfmBOoq80iBfN4GDlblDx4Ll_RNQNbhJVeqYQlYP8_slLei-IhRmAI5X)
+Working with the [Winbond 3V serial flash memory chip](https://www.mouser.com/datasheet/2/949/w25q128jv_revf_03272018_plus-1489608.pdf?srsltid=AfmBOoq80iBfN4GDlblDx4Ll_RNQNbhJVeqYQlYP8_slLei-IhRmAI5X)
 
 ## Info from Data Sheet
 
