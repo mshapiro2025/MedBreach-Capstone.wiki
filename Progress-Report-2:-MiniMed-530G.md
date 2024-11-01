@@ -1,5 +1,7 @@
 # Arduino Programming for Chip Manipulation
 
+This week, I worked with Tom Claflin to start learning how to program an Arduino to manipulate a connected chip in order to perform actions like read data.
+
 Working with the [Winbond 3V serial flash memory chip](https://www.mouser.com/datasheet/2/949/w25q128jv_revf_03272018_plus-1489608.pdf?srsltid=AfmBOoq80iBfN4GDlblDx4Ll_RNQNbhJVeqYQlYP8_slLei-IhRmAI5X)
 
 ## Info from Data Sheet
