@@ -17,18 +17,15 @@
 
 Two notable chips were identified, all on the front of PCB 2. The lowest chip on the board is a Cypress 48-pin FBGA static RAM chip.
 
-This chip will require chip-off analysis, so further investigation of its use was postponed.&#x20;
+This chip will require chip-off analysis, so further investigation of its use was postponed.
 
-The highest chip on the board is a Hitachi H8/3067 series CPU. The data sheet is below:&#x20;
+The highest chip on the board is a Hitachi H8/3067 series CPU. The data sheet is [here](https://www.farnell.com/datasheets/101894.pdf).
 
-{% embed url="https://www.farnell.com/datasheets/101894.pdf" %}
+By searching in the data sheet for information regarding exploitable protocols (UART, JTag, etc.), we discovered that this chip utilizes UART.
 
-By searching in the data sheet for information regarding exploitable protocols (UART, JTag, etc.), we discovered that this chip utilizes UART.&#x20;
+The next step is to identify which pins are the UART pins. By searching for serial communications in the list of pins, we can find the Tx and Rx pins listed and correlate those IDs to the chip diagram. We can also identify the VCC and VSS pins for ground and voltage.
 
-The next step is to identify which pins are the UART pins. By searching for serial communications in the list of pins, we can find the Tx and Rx pins listed and correlate those IDs to the chip diagram. We can also identify the VCC and VSS pins for ground and voltage.&#x20;
-
-
-## Chip Exploitation
+## CPU
 
 Since the 48-pin FBGA chip requires chip-off analysis with a custom tool for its form factor, we began with the Hitachi CPU. Our chip analysis informed us that this chip had two sets of pins (pins 12-15) that use UART, which is potentially exploitable. Since the power source for the device has been removed, the device must be powered using alternate methods. Before attempting to use a DC power source, the chip must be tested for functionality. By using a VR table to make connections to the individual pins, we can avoid soldering.&#x20;
 
@@ -41,13 +38,13 @@ ls /dev
 sudo screen /dev/ttyUSB0 115200
 ```
 
-In the screen command, "ttyUSB0" is the name of the USB as found using the first command, and 115200 is a random bit rate. After a few moments of the screen command being active, data appeared. It was illegible, indicating that the bit rate was incorrect, but it verifies that data is flowing and the chip is powered.&#x20;
+In the screen command, "ttyUSB0" is the name of the USB as found using the first command, and 115200 is a random bit rate. After a few moments of the screen command being active, data appeared. It was illegible, indicating that the bit rate was incorrect, but it verifies that data is flowing and the chip is powered.
 
-The next step was to perform a logic capture to visualize the data flow with a Saleae Logic Analyzer. The ground cable connecting the VR table to the Attify Badge was removed, as were the Tx and Rx cables. One ground cable on the Saleae was connected to the VR table where the chip's ground pin was, and another was connected to the Attify Badge's ground pin. Two non-ground cables on the Saleae were connected to the VR table where the Tx and Rx pins were. The voltage cable was left on the Attify Badge, and the Badge was unplugged from the Kali laptop.&#x20;
+The next step was to perform a logic capture to visualize the data flow with a Saleae Logic Analyzer. The ground cable connecting the VR table to the Attify Badge was removed, as were the Tx and Rx cables. One ground cable on the Saleae was connected to the VR table where the chip's ground pin was, and another was connected to the Attify Badge's ground pin. Two non-ground cables on the Saleae were connected to the VR table where the Tx and Rx pins were. The voltage cable was left on the Attify Badge, and the Badge was unplugged from the Kali laptop.
 
-We downloaded Saleae's Logic 2 application onto a separate Windows laptop and opened it, then selected the Saleae device and started a logic capture before plugging the Badge back into the Kali laptop to power it again. Once it was powered, the logic analyzer showed data and voltage movement. It was determined based on the logic analyzer that utilizing this chip may not yield a shell, so the testing switched to the static RAM chip.&#x20;
+We downloaded Saleae's Logic 2 application onto a separate Windows laptop and opened it, then selected the Saleae device and started a logic capture before plugging the Badge back into the Kali laptop to power it again. Once it was powered, the logic analyzer showed data and voltage movement. It was determined based on the logic analyzer that utilizing this chip may not yield a shell, so the testing switched to the static RAM chip.
 
-# Moving Forward
+# Static RAM Chip
 
 ## Remove the Static RAM Chip
 
