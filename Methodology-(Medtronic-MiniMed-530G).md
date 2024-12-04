@@ -78,9 +78,9 @@ Analyze static RAM sheet to determine what needs to happen to pull data
 This determines that the Chip Enable (CE) pin and Output Enable (OE) pin must be set low, and the Write Enable (WE) pin must be set high, then the BLE pin must be set low. Then, a memory address must be sent to the A0 pin and the data at that memory address will be read from the I/O0 pin. 
 
 Connect static RAM chip to Arduino and write script to pull data
-> Write Arduino script based off of information pulled from data sheet, as seen above. Put Arduino script in [Arduino IDE](https://www.arduino.cc/en/software). See script in this GitHub.
+> Write Arduino script based off of information pulled from data sheet, as seen above. Put Arduino script in [Arduino IDE](https://www.arduino.cc/en/software). The IDE can be installed on a Windows, Linux, or MacOS host with a GUI from the link. See script in this GitHub.
 > Solder wires to pins on static RAM chip based on information found on data sheet. The voltage and ground pins should also be soldered.
-> Connect soldered wires to Arduino pins- pin numbers should align with the set pins in the script. 
+> Connect soldered wires to Arduino pins- pin numbers should align with the set pins in the script. Connect the Arduino to the host running the IDE. The IDE should auto-detect the Arduino. 
 > Run Arduino script to obtain all information from static RAM chip.
 
 Pull firmware and analyze with binwalk or dd
