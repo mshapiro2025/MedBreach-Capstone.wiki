@@ -13,7 +13,7 @@
 * use pliers to remove PCB stack
 * separate PCBs
 
-## Chip Analysis
+# Chip Analysis
 
 Two notable chips were identified, all on the front of PCB 2. The lowest chip on the board is a Cypress 48-pin FBGA static RAM chip.
 
@@ -25,7 +25,7 @@ By searching in the data sheet for information regarding exploitable protocols (
 
 The next step is to identify which pins are the UART pins. By searching for serial communications in the list of pins, we can find the Tx and Rx pins listed and correlate those IDs to the chip diagram. We can also identify the VCC and VSS pins for ground and voltage.
 
-## CPU
+# CPU
 
 Since the 48-pin FBGA chip requires chip-off analysis with a custom tool for its form factor, we began with the Hitachi CPU. Our chip analysis informed us that this chip had two sets of pins (pins 12-15) that use UART, which is potentially exploitable. Since the power source for the device has been removed, the device must be powered using alternate methods. Before attempting to use a DC power source, the chip must be tested for functionality. By using a VR table to make connections to the individual pins, we can avoid soldering.&#x20;
 
