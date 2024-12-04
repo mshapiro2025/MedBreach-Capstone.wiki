@@ -49,30 +49,45 @@ We downloaded Saleae's Logic 2 application onto a separate Windows laptop and op
 
 # Moving Forward
 
-Practice soldering- will need to solder to the pins on the bottom of the static RAM
+## Remove the Static RAM Chip
 
-Take static ram chip off with chip-off
-> Set PCB with RAM on hot plate- preheat with heating function on hot plate to 200-300 degrees Celsius. 
-> Apply flux to the PCB while preheating.
-> Begin to apply heat with the hot air gun at 300-500 degrees Celsius around the edges of the chip. 
-> Continue to apply flux as heat is applied. 
-> Test for movement with a pair of tweezers. If the chip is moving, remove immediately. 
-> If necessary, leave the hot air gun suspended over the chip for a few minutes, then check again. 
-> Once the chip is removed, this step is complete. 
+Step 1: Place PCB on frame above hot plate and secure in place. The PCB should not be able to move around during this process.
+
+Step 2: Turn on the hot plate and preheat it to 200-300 degrees Celsius. Wait for the plate to heat up completely before continuing.
+
+Step 3: Apply flux liberally to the chip being removed.
+
+Step 4: Turn on the hot air gun and heat it to 300-500 degrees Celsius. Take the hot air gun and circle it slowly around the chip, pointing it at the sides. Do this for several minutes.
+
+Step 5: Take tweezers and attempt to move the chip. If it's ready to come off, it will move easily. Once the chip has started moving, remove it immediately to avoid it resoldering to the board in the wrong position. If the chip does not move, continue heating it with the hot air gun and applying flux. Retry every few minutes.
+
+## Soldering
+
+Step 1: Gather equipment necessary. This includes protective equipment (gloves, goggles, respirator), fume extractor, flux, lead solder, wires, isopropyl, brush, solder wick, and the chip.
+
+Step 2: Prep the station. Equip protective gear. Stick the chip to the table with double-sided tape. Position microscope over chip. Bring fume extractor close and turn on. Turn on soldering iron. Apply flux liberally to the chip. Cut appropriate length of wire. 
+
+Step 3: Solder. Remove soldering iron and gently touch to the end of the lead solder, gathering a small amount on the tip of the iron. Position the wire in one hand and the iron in the other close to the pin being soldered, then look through the microscope. Hold the tip of the wire to the pin, then bring the iron with the lead solder down to press the wire to the pin. Keep tapping and adjusting as necessary until the tip of the wire is fully attached to the pin and does not touch any other pins. The wire should be able to withstand being pulled from the other end without disconnecting from the chip. Apply more flux if needed. If soldering multiple pins, start with the pin highest up on the chip and furthest away from the hand holding the soldering iron. 
+
+Step 5: Cleanup. Tape all attached wires down to the table. Take the solder wick and press a clean length of it to the points on the chip where solder needs to be removed. Press the soldering iron against the wick and move both the iron and the wick together across the chip slowly, until no resistance is felt. Douse the chip in isopropyl alcohol, and gently use the brush to get rid of any remaining flux. 
+
+## Analyzing the Static RAM Chip
 
 Analyze static RAM sheet to determine what needs to happen to pull data
 > Search data sheet for information regarding which pins take part in data transfer.
 > Search data sheet for information regarding how those pins must be utilized.
 > Search data sheet for information regarding how the pins must be manipulated to output data.
 
+This determines that the Chip Enable (CE) pin and Output Enable (OE) pin must be set low, and the Write Enable (WE) pin must be set high, then the BLE pin must be set low. Then, a memory address must be sent to the A0 pin and the data at that memory address will be read from the I/O0 pin. 
+
 Connect static RAM chip to Arduino and write script to pull data
-> Write Arduino script based off of information pulled from data sheet. 
-> Solder wires to pins on static RAM chip based on information found on data sheet.
-> Connect soldered wires to Arduino.
+> Write Arduino script based off of information pulled from data sheet, as seen above. Put Arduino script in [Arduino IDE](https://www.arduino.cc/en/software). See script in this GitHub.
+> Solder wires to pins on static RAM chip based on information found on data sheet. The voltage and ground pins should also be soldered.
+> Connect soldered wires to Arduino pins- pin numbers should align with the set pins in the script. 
 > Run Arduino script to obtain all information from static RAM chip.
 
 Pull firmware and analyze with binwalk or dd
 > Take data obtained from static RAM chip and analyze.
-> Test binwalk and dd commands to see if the data obtained is a firmware image.
-> If so, use binwalk and dd to extract firmware. 
-> Search for useful information like data from pump usage, password hashes, etc.
+> Test binwalk and dd commands to see if the data obtained is a firmware image. (ex. `file firmware.bin` to see what file type the collected data is, `binwalk firmware.bin` and `binwalk -e firmware.bin` to extract the file system)
+> If so, use binwalk and dd to extract firmware. (`binwalk -e firmware.bin`)
+> Search for useful information like data from pump usage, password hashes, etc. by navigating the file system.
