@@ -22,7 +22,7 @@ This flips the pin order shown in the previous diagram.
 
 The chip set up on the VR table is seen below:
 
-
+![IMG_0813](https://github.com/user-attachments/assets/6e1eb4e6-98ae-45c7-862e-06fa091c0b15)
 
 In addition to the pins mentioned in the data sheet, ground (Vss) and voltage (Vcc) also had to be connected to the VR table so the chip could be powered properly. The data sheet specifies that the chip has a voltage range of 1.65V to 2.25V, and the VR table has a built-in power option of 1.8V, so I could connect the voltage pin to power directly through the VR table. 
 
