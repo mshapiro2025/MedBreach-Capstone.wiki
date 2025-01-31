@@ -12,6 +12,8 @@ These pins can be identified using the diagram provided in the data sheet, as se
 
 ![image](https://github.com/user-attachments/assets/946b6593-28c3-4858-a357-e2f98d37f9b7)
 
+In order to read from this chip without soldering it, I will be connecting the chip to a VR table. This device has articulated arms with pins on the end of each that can be moved to connect to the pins on the chip. These arms are then wired to connect to pins at the base of the table that can be wired to other devices. This usage was previously discussed in the methodology for this device's testing. 
+
 The pin's numbers are usually determined by a small dot in one of the corners on the top of the chip indicating which pin is the first. Once that dot was located, I was able to orient the chip on the VR table according to the diagrams provided by the data sheet that indicate the pin positioning when the chip is being viewed from the top and from the bottom. 
 
 ![image](https://github.com/user-attachments/assets/24ff6473-8ca8-40ff-b511-91a4da82699d)
@@ -22,5 +24,12 @@ The chip set up on the VR table is seen below:
 
 
 
-
 In addition to the pins mentioned in the data sheet, ground (Vss) and voltage (Vcc) also had to be connected to the VR table so the chip could be powered properly. The data sheet specifies that the chip has a voltage range of 1.65V to 2.25V, and the VR table has a built-in power option of 1.8V, so I could connect the voltage pin to power directly through the VR table. 
+
+# Manipulating the Chip
+
+Now that the chip is attached to the VR table, it can be connected to the Arduino microcontroller. As previously discussed in the methodology for this device, the Arduino microcontroller allows me to create and run programs to manipulate the chip. The current version of this program is available [here](https://github.com/mshapiro2025/MedBreach-Capstone/blob/main/staticram_shapiro.ino). 
+
+# Moving Forward
+
+The next step is to test the Arduino program on the chip. I will connect the chip to a breadboard, then to the Arduino microcontroller, and connect the Arduino to my computer to run the program from the Arduino IDE. If the chip is connected correctly and the program works properly, I will be able to read from the first memory address. Then, I can modify my FOR loop calling the send_address function to read from more memory addresses and pull data from the chip. 
