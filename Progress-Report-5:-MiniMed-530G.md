@@ -40,6 +40,7 @@ This confirmed that all three pins were functioning as intended with the program
 
 <img width="334" alt="Screenshot 2025-02-13 at 3 29 02 PM" src="https://github.com/user-attachments/assets/884f2c76-e1f3-4ef6-a94e-6b9a15813a45" />
 
+
 <img width="844" alt="Screenshot 2025-02-13 at 3 29 38 PM" src="https://github.com/user-attachments/assets/2de78ab5-b010-4202-aa78-fbad74c78e69" />
 Logic capture of address pin
 <img width="858" alt="Screenshot 2025-02-13 at 3 30 51 PM" src="https://github.com/user-attachments/assets/3edffb97-ff59-4f99-bcd3-60e5c6117e8d" />
