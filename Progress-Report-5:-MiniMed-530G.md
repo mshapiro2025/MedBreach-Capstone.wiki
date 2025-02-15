@@ -36,26 +36,30 @@ The logic analyzer allowed easy troubleshooting of the Arduino program written f
 
 <img width="862" alt="Screenshot 2025-02-13 at 3 21 48 PM" src="https://github.com/user-attachments/assets/9108a6be-3ba7-4430-9171-dfd8ec9b6841" />
 
-This confirmed that all three pins were functioning as intended with the program. Next, the address pin was connected to the logic analyzer to test the flow of data through the address pin. The send_address function was uncommented and it was called in the loop function, but without the for loop to run through multiple addresses. First, the address 0x01 was tested, and the results were as seen below:
+This confirmed that all three pins were functioning as intended with the program. Next, the address pin was connected to the logic analyzer to test the flow of data through the address pin. The send_address function was uncommented and it was called in the loop function, but without the for loop to run through multiple addresses. 
 
 <img width="334" alt="Screenshot 2025-02-13 at 3 29 02 PM" src="https://github.com/user-attachments/assets/884f2c76-e1f3-4ef6-a94e-6b9a15813a45" />
 
+First, the address 0x01 was tested, and the results were as seen below:
 
 <img width="844" alt="Screenshot 2025-02-13 at 3 29 38 PM" src="https://github.com/user-attachments/assets/2de78ab5-b010-4202-aa78-fbad74c78e69" />
-Logic capture of address pin
+
+Then, the data flow of the Input/Output pin was tested with the same program running: 
+
 <img width="858" alt="Screenshot 2025-02-13 at 3 30 51 PM" src="https://github.com/user-attachments/assets/3edffb97-ff59-4f99-bcd3-60e5c6117e8d" />
-Logic capture of I/O pin
+
+Next, the memory address was changed to 0x32 and the data flow of the Input/Output pin was tested again. This verified that the data coming from the Input/Output pin was changing based on the memory address, which is a good sign: 
 
 <img width="858" alt="Screenshot 2025-02-13 at 3 34 25 PM" src="https://github.com/user-attachments/assets/0055f61b-d9f1-4796-9692-618a69056b0b" />
-Logic capture of I/O pin with 0x32 sent
+
+Finally, the full program was tested and the data flow of the Input/Output pin was recorded for ten seconds and saved to a .bin file: 
 
 <img width="850" alt="Screenshot 2025-02-13 at 3 40 13 PM" src="https://github.com/user-attachments/assets/da86d5de-767d-4790-a543-dc89ebe587cf" />
-Logic capture of I/O pin with loop
 
-Problem: seeing I/O data through the logic analyzer but not in the Arduino IDE. 
+That file was opened in 010 Editor to get a quick view of the contents (obviously, none of it is readable, but it is data). 
 
 <img width="983" alt="Screenshot 2025-02-13 at 3 59 36 PM" src="https://github.com/user-attachments/assets/7ae9cb7b-aec3-4dd6-8f7f-857032c2c57c" />
-Saved 10-second data stream capture as binary and opened in 010 editor
 
+# Next Steps
 
-
+The final step of this project is to gather all of the data on the chip and format it so it is usable. 
