@@ -28,6 +28,8 @@ Voltage (Vcc): connected directly to the 1.8V port on the VR table.
 
 In order to test that none of the pins connected to the VR table arms were touching, I used an AstroAI AM33D multimeter to test for crossover. Two cords were connected to the multimeter, each with pins on the end. Then, I held those pins to two of the plugs at the end of the cords connected to the pins on the VR table (the black and red cords seen in the earlier image). If the pins on the VR table connected to those cords were touching, the multimeter would make a sound. I repeated this process for each pair of pins that were closely situated on the chip, and none were touching. 
 
+The next step was to use a logic analyzer to test for 
+
 <img width="862" alt="Screenshot 2025-02-13 at 3 21 48 PM" src="https://github.com/user-attachments/assets/9108a6be-3ba7-4430-9171-dfd8ec9b6841" />
 
 Confirmed WE, CE, BLE
