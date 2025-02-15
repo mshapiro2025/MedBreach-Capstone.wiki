@@ -30,6 +30,8 @@ In order to test that none of the pins connected to the VR table arms were touch
 
 The next step was to use a logic analyzer to test for 
 
+![IMG_0879](https://github.com/user-attachments/assets/d37d1f0a-9ef1-42f9-af0f-3b358cde86e6)
+
 <img width="862" alt="Screenshot 2025-02-13 at 3 21 48 PM" src="https://github.com/user-attachments/assets/9108a6be-3ba7-4430-9171-dfd8ec9b6841" />
 
 Confirmed WE, CE, BLE
