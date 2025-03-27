@@ -2,18 +2,23 @@
 
 The goal with the Cypress Static RAM chip is to attempt to read data from it. The data sheet provided for this chip states that in order to read from the chip, the Chip Enable (CE) and Output Enable (OE) pins must be set to LOW, and the Write Enable (WE) pin must be set to HIGH. Then, the Byte Low Enable (BLE) pin can be set to LOW. Once these actions are performed, a memory address can be specified on one of the address (A) pins and the data at that address will be outputted to one of the Input/Output (I/O) pins. These instructions from the data sheet can be seen below:
 
+![image](https://github.com/user-attachments/assets/a0c3e73e-adda-4d22-b1b8-99f17f8eada7)
 
 These pins can be identified using the diagram provided in the data sheet, as seen below:
 
+![image](https://github.com/user-attachments/assets/085f472e-4027-4861-8bae-c7e7d6ee8aa6)
 
 In order to read from this chip without soldering it, I will be connecting the chip to a VR table. This device has articulated arms with pins on the end of each that can be moved to connect to the pins on the chip. These arms are then wired to connect to pins at the base of the table that can be wired to other devices. This usage was previously discussed in the methodology for this device's testing.
 
 The pin's numbers are usually determined by a small dot in one of the corners on the top of the chip indicating which pin is the first. Once that dot was located, I was able to orient the chip on the VR table according to the diagrams provided by the data sheet that indicate the pin positioning when the chip is being viewed from the top and from the bottom.
 
+![image](https://github.com/user-attachments/assets/81300305-037c-437f-aa51-31e510a4f43e)
 
 This flips the pin order shown in the previous diagram.
 
 The chip set up on the VR table is seen below:
+
+INSERT PHOTO HERE
 
 In addition to the pins mentioned in the data sheet, ground (Vss) and voltage (Vcc) also had to be connected to the VR table so the chip could be powered properly. The data sheet specifies that the chip has a voltage range of 1.65V to 2.25V, and the VR table has a built-in power option of 1.8V, so I could connect the voltage pin to power directly through the VR table.
 
