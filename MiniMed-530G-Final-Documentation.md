@@ -1,4 +1,35 @@
-# Static RAM Chip
+# Initial Teardown
+
+## Removing End Cap
+Small, sharp utensils (ex. pocket knife) were used to remove some of the glue from the end seam on the cap. Then, a heat gun was used to further melt the glue on the end seam. Finally, the pump was clamped in a vice, a flathead screwdriver was placed in the small gap in the end seam, and the screwdriver was hammered into the seam until the end cap came loose. Then, the ribbon cable from the end cap was removed and the PCBs were removed from inside the pump with pliers. Finally, the PCBs were separated and analyzed. 
+
+## Chip Analysis
+
+Two notable chips were identified, all on the front of PCB 2. The lowest chip on the board is a Cypress 48-pin FBGA static RAM chip. The highest chip on the board is a Hitachi H8/3067 series CPU. By searching in the data sheet for information regarding exploitable protocols (UART, JTag, etc.), we discovered that this chip utilizes UART. 
+
+![image](https://github.com/user-attachments/assets/68b9c623-9401-46a0-80d0-3d6d3aadf741)
+
+![image](https://github.com/user-attachments/assets/a719029c-bd6d-4153-9ba7-7bd8df61bdc9)
+
+![image](https://github.com/user-attachments/assets/09435e89-22a0-4529-a3ef-d153737e71fa)
+
+# Chip Exploitation: CPU
+
+Since the 48-pin FBGA chip requires chip-off analysis with a custom tool for its form factor, exploitation began with the Hitachi CPU. The chip analysis indicated that this chip had two sets of pins (pins 12-15) that use UART, which is potentially exploitable. Since the power source for the device has been removed, the device must be powered using alternate methods. Before attempting to use a DC power source, the chip must be tested for functionality. By using a VR table to make connections to the individual pins, soldering can be avoided.
+
+Four of the arms on the VR table were attached to four pins: VCC (Pin 1), VSS (Pin 11), Tx (Pin 13), and Rx (Pin 15). A camera aimed at the CPU and connected to a monitor was used to get a close-up of the pins and make the connections properly. 
+
+Once the pins were connected, the four arms of the VR table could be used to connect the chip to an Attify Badge. The ground pin on the CPU was connected to a ground pin on the Badge, the voltage pin on the CPU was connected to a 5V pin on the Badge, and the Tx and Rx pins on the CPU were connected to the Rx and Tx pins on the badge, respectively. The Badge was then connected to a Kali Linux laptop. The following commands allowed us to see the connected Badge and test for data flow:
+
+`ls /dev`
+`sudo screen /dev/ttyUSB0 115200`
+
+In the screen command, "ttyUSB0" is the name of the USB as found using the first command, and 115200 is a random bit rate. After a few moments of the screen command being active, data appeared. It was illegible, indicating that the bit rate was incorrect, but it verifies that data is flowing and the chip is powered. 
+
+The next step was to perform a logic capture to visualize the data flow with a Saleae Logic Analyzer. The ground cable connecting the VR table to the Attify Badge was removed, as were the Tx and Rx cables. One ground cable on the Saleae was connected to the VR table where the chip's ground pin was, and another was connected to the Attify Badge's ground pin. Two non-ground cables on the Saleae were connected to the VR table where the Tx and Rx pins were. The voltage cable was left on the Attify Badge, and the Badge was unplugged from the Kali laptop. 
+We downloaded Saleae's Logic 2 application onto a separate Windows laptop and opened it, then selected the Saleae device and started a logic capture before plugging the Badge back into the Kali laptop to power it again. Once it was powered, the logic analyzer showed data and voltage movement.
+
+# Chip Exploitation: Static RAM Chip
 
 The goal with the Cypress Static RAM chip is to attempt to read data from it. The data sheet provided for this chip states that in order to read from the chip, the Chip Enable (CE) and Output Enable (OE) pins must be set to LOW, and the Write Enable (WE) pin must be set to HIGH. Then, the Byte Low Enable (BLE) pin can be set to LOW. Once these actions are performed, a memory address can be specified on one of the address (A) pins and the data at that address will be outputted to one of the Input/Output (I/O) pins. These instructions from the data sheet can be seen below:
 
