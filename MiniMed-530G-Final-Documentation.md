@@ -8,9 +8,11 @@ These pins can be identified using the diagram provided in the data sheet, as se
 
 ![image](https://github.com/user-attachments/assets/085f472e-4027-4861-8bae-c7e7d6ee8aa6)
 
-In order to read from this chip without soldering it, I will be connecting the chip to a VR table. This device has articulated arms with pins on the end of each that can be moved to connect to the pins on the chip. These arms are then wired to connect to pins at the base of the table that can be wired to other devices. This usage was previously discussed in the methodology for this device's testing.
+## Initial Read Testing
 
-The pin's numbers are usually determined by a small dot in one of the corners on the top of the chip indicating which pin is the first. Once that dot was located, I was able to orient the chip on the VR table according to the diagrams provided by the data sheet that indicate the pin positioning when the chip is being viewed from the top and from the bottom.
+In order to read from this chip without soldering it, the chip was connected to a VR table. This device has articulated arms with pins on the end of each that can be moved to connect to the pins on the chip. These arms are then wired to connect to pins at the base of the table that can be wired to other devices. This usage was previously discussed in the methodology for this device's testing.
+
+The pin's numbers are usually determined by a small dot in one of the corners on the top of the chip indicating which pin is the first. Once that dot was located, the chip was oriented on the VR table according to the diagrams provided by the data sheet that indicate the pin positioning when the chip is being viewed from the top and from the bottom.
 
 ![image](https://github.com/user-attachments/assets/81300305-037c-437f-aa51-31e510a4f43e)
 
@@ -70,9 +72,35 @@ Finally, the full program was tested and the data flow of the Input/Output pin w
 
 ![image](https://github.com/user-attachments/assets/f2873498-ae3f-43f6-8c91-199b63652ba3)
 
-That file was opened in 010 Editor to get a quick view of the contents (obviously, none of it is readable, but it is data).
+That file was opened in 010 Editor to get a quick view of the contents, confirming that there was actual data flowing.
 
 ![image](https://github.com/user-attachments/assets/f20ee38e-0297-41a8-a1c8-a07f0a6dbd61)
+
+
+
+In order to capture the firmware on the static RAM chip using a logic analyzer, we decided to wire the chip to the board and power the CPU with a DC power supply. This would allow the static RAM chip to boot normally so the firmware could be captured. In order to know what CPU pins to connect to for the logic analyzer, the connections between the pins that connected the static RAM chip's Input/Output pins to the PCB and the CPU pins were tested. This was achieved by connecting one wire of a multimeter in continuity mode to the Input/Output pins for the static RAM chip on the board and touching the other wire of the multimeter to various pins on the CPU. When the multimeter beeped, it indicated a connection between those two pins. Through this testing, it was determined that the Input/Output pins (denoted by I/Ox) matched to the Dx pins on the CPU, which can be seen on the chip diagram below:
+
+![image](https://github.com/user-attachments/assets/10741b68-3ee1-45c6-84eb-98bc93986139)
+
+## Reassembling the Device
+
+In order to boot the device as if it were still fully functional, it had to be reassembled. This means that the static RAM chip had to be soldered back onto the board and the four PCBs had to be reconnected. In addition, the CPU had to be soldered to in order to perform our man-in-the-middle attack to capture the data between the static RAM chip and the CPU.
+
+First, we soldered wires to the CPU. We soldered to the pins previously identified as the pins connected to the static RAM chip's Input/Output pins, which were the Dx pins on the CPU. There were sixteen of these pins. We also soldered to a Vcc (voltage) and a Vss (ground) pin.
+
+
+
+These wires had to be soldered to avoid the connector above (or in the provided picture, to the left of) the chip, since that connector is used to link PCBs. Next, the static RAM chip was resoldered on. First, it was "reballed". This entailed covering the chip with flux and attaching small, uniform amounts of lead solder to each pin. Since the chip has been cleaned and soldered to, it needed fresh solder to reattach to the PCB.
+
+IMG_1311
+
+Once the chip was reballed, the rest of the PCB was covered with heat-resistant tape to prevent other chips from being affected. Then, the spot where the static RAM chip was originally was covered with flux and heated with a hot air gun. Then, the chip was reset onto that spot and heated with the hot air gun until it had set completely.
+
+
+
+Finally, the device was reassembled. Each PCB had connectors to the other boards, and those connectors were snapped back together.
+
+
 
 # How To:
 
